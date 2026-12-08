@@ -111,16 +111,12 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // Add staggered loading animation to hero elements
 document.addEventListener('DOMContentLoaded', function() {
-
   // Automatically update copyright year
-  const currentYear = document.getElementById("current-year");
-
-  if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('current-year');
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
   }
-
   const heroElements = document.querySelectorAll('.hero-content > *');
-
   heroElements.forEach((element, index) => {
     element.style.opacity = '0';
     element.style.transform = 'translateY(30px)';
