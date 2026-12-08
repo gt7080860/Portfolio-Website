@@ -12,7 +12,7 @@ UPLOAD_FOLDER = 'static'
 ALLOWED_EXTENSIONS = {'pdf'}
 
 # Fixed, permanent resume path
-RESUME_FILENAME = 'Gaurav-Tiwari-Resume.pdf'
+RESUME_FILENAME = 'Gaurav_Tiwari_Resume.pdf'
 RESUME_PATH = os.path.join(UPLOAD_FOLDER, RESUME_FILENAME)
 
 PROJECTS_JSON = 'static/projects.json'
