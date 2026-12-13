@@ -1331,10 +1331,10 @@ footer {
   }
 }
 
-/* For Employers (personal letter) */
-/* Adding the section shifts the even/odd stripe; keep Contact looking as before */
-#contact {
-  background: none;
+/* For Employers page (personal letter) */
+.employers-page {
+  padding-top: 6.5rem;
+  min-height: calc(100vh - 140px);
 }
 
 .letter-icon {
@@ -1418,7 +1418,15 @@ footer {
   color: var(--primary);
 }
 
+.letter-resume a + a {
+  margin-left: 1.5rem;
+}
+
 @media (max-width: 768px) {
+  .employers-page {
+    padding-top: 6rem;
+  }
+
   .letter {
     padding: 1.75rem 1.5rem;
     font-size: 1rem;

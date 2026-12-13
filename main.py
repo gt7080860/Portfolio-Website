@@ -12,7 +12,7 @@ UPLOAD_FOLDER = 'static'
 ALLOWED_EXTENSIONS = {'pdf'}
 
 # Fixed, permanent resume path
-RESUME_FILENAME = 'Gaurav_Tiwari_Resume.pdf'
+RESUME_FILENAME = 'Gaurav-Tiwari-Resume.pdf'
 RESUME_PATH = os.path.join(UPLOAD_FOLDER, RESUME_FILENAME)
 
 PROJECTS_JSON = 'static/projects.json'
@@ -45,6 +45,11 @@ def portfolio():
         projects = []
 
     return render_template('index.html', projects=projects)
+
+
+@app.route('/employers')
+def employers():
+    return render_template('employers.html')
 
 
 @app.route('/admin/login', methods=['GET', 'POST'])

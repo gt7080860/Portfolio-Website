@@ -40,6 +40,7 @@ function handleScrollAnimations() {
 
 // Load projects with enhanced styling
 function loadProjects() {
+  if (!document.getElementById("projects-container")) return;
   fetch("/static/projects.json")
     .then((response) => response.json())
     .then((projects) => {
