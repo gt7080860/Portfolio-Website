@@ -97,6 +97,21 @@ header {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo-mark {
+  height: 36px;
+  width: auto;
+}
+
+.footer-logo {
+  height: 34px;
+  width: auto;
+  margin-bottom: 0.75rem;
+  opacity: 0.9;
 }
 
 nav ul {

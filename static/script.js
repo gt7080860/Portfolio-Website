@@ -111,11 +111,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // Add staggered loading animation to hero elements
 document.addEventListener('DOMContentLoaded', function() {
-  // Automatically update copyright year
-  const yearEl = document.getElementById('current-year');
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
   const heroElements = document.querySelectorAll('.hero-content > *');
   heroElements.forEach((element, index) => {
     element.style.opacity = '0';
@@ -147,3 +142,11 @@ if ('IntersectionObserver' in window) {
     observer.observe(el);
   });
 }
+
+// Keep the footer year current automatically
+document.addEventListener('DOMContentLoaded', function() {
+  const yearEl = document.getElementById('current-year');
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+});
